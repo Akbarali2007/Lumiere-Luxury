@@ -67,13 +67,13 @@ export default function DashboardLayout({ children }) {
   }
 
   return (
-    <div className="min-h-screen w-full bg-[#FDF8F9] flex overflow-x-hidden">
+    <div className="min-h-screen w-full bg-[#FDF8F9]">
       <Sidebar
         mobileOpen={mobileMenuOpen}
         onClose={() => setMobileMenuOpen(false)}
       />
 
-      <div className="flex-1 flex flex-col min-w-0">
+      <div className="flex-1 flex flex-col min-w-0 lg:pl-64">
         <Header
           searchKeyword={searchKeyword}
           setSearchKeyword={setSearchKeyword}

@@ -61,7 +61,7 @@ export default function Sidebar({ mobileOpen = false, onClose = () => {} }) {
   };
 
   const sidebarContent = (
-    <aside className="w-72 max-w-[82vw] lg:w-64 bg-[#0F1722] text-slate-300 flex flex-col justify-between h-full lg:h-screen lg:sticky lg:top-0 border-r border-[#1E293B] font-sans select-none">
+    <aside className="w-72 max-w-[82vw] lg:w-64 lg:fixed lg:inset-y-0 lg:left-0 lg:z-30 bg-[#0F1722] text-slate-300 flex flex-col justify-between h-full lg:h-screen border-r border-[#1E293B] font-sans select-none">
       {/* Top Section: Brand Logo & Stacked Navigation */}
       <div className="flex-1 overflow-y-auto">
         <div className="px-5 py-5 lg:px-6 lg:py-6 flex items-center justify-between gap-2">
